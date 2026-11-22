@@ -14,4 +14,10 @@ app.get('/', (req, res) => {
 app.use('/api/tasks', taskRoutes);
 app.use('/api/reports', reportsRouter);
 
+app.use((req, res) => {
+    res.status(404).json({ message: 'Adres bulunamadı.' });
+});
+
+app.use(errorHandler);
+
 module.exports = app;
