@@ -1,6 +1,7 @@
 const express = require('express');
 const app = express();
 const taskRoutes = require('./routes/tasks.routes');
+const errorHandler = require('./middleware/errorHandler');
 const reportsRouter = require('./routes/reports.routes');
 const logger = require('./middleware/logger');
 
