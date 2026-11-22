@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Proje Yapısı",
+    "description": "Proje yapısı oluşturuldu.",
+    "status": "pending",
+    "priority": "high",
+    "assignee": null,
+    "createdAt": "2026-11-22T19:17:24.426Z"
+  },
+  {
+    "id": 2,
+    "title": "Veri Oluşturumu",
+    "description": "Veriler oluşturuldu",
+    "status": "completed",
+    "priority": "medium",
+    "assignee": null,
+    "createdAt": "2026-11-22T19:27:24.426Z"
+  },
+  {
+    "id": 3,
+    "title": "Backend",
+    "description": "Backend çalışması",
+    "status": "pending",
+    "priority": "medium",
+    "assignee": "musa",
+    "createdAt": "2026-11-22T19:37:24.426Z"
+  },
+  {
+    "id": 4,
+    "title": "Son",
+    "description": "Son görev",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "ali",
+    "createdAt": "2026-11-22T19:07:24.426Z"
+  }
+]
