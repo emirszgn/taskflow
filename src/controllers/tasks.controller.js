@@ -78,8 +78,8 @@ const updateTask = (req, res) => {
         ...oldTask, 
         title: title !== undefined ? title.trim() : oldTask.title,
         description: description ?? oldTask.description,
-        status: status.toLowerCase() ?? oldTask.status,
-        priority: priority.toLowerCase() ?? oldTask.priority,
+        status: status !== undefined ? status.toLowerCase() : oldTask.status,
+        priority: priority !== undefined ? priority.toLowerCase() : oldTask.priority,
         assignee: assignee === undefined ? oldTask.assignee : (assignee ? assignee.trim().toLowerCase() : null),
     };
 
