@@ -42,6 +42,7 @@ taskflow/
 
 ## Endpoint'ler
 
+<<<<<<< HEAD
 | #  | Yöntem | Adres                       | Açıklama                      |
 | 1  | POST   | /api/tasks                  | Görev ekle                    |
 | 2  | GET    | /api/tasks                  | Tüm görevleri listele         |
@@ -69,6 +70,7 @@ taskflow/
 
 | Parametre | Örnek            | Açıklama                |
 |-----------|------------------|-------------------------|
+<<<<<<< HEAD
 | keyword   | ?keyword=backend | Başlıkta aranacak kelime|
 
 ## Doğrulama
@@ -106,3 +108,6 @@ Tüm testler Postman ile yapılmıştır. Görüntüler `docs/screenshots/` klas
 
 **Görev silme (DELETE)**
 ![Görev silme](docs/screenshots/delete.png)
+=======
+| keyword   | ?keyword=backend | Aranacak kelime         |
+>>>>>>> 9f3709b535a8eccfd9998ca740d1fb4724be065b
