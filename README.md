@@ -41,8 +41,9 @@ taskflow/
 ```
 
 ## Endpoint'ler
-
+ 
 | #  | Yöntem | Adres                       | Açıklama                      |
+|----|--------|-----------------------------|-------------------------------|
 | 1  | POST   | /api/tasks                  | Görev ekle                    |
 | 2  | GET    | /api/tasks                  | Tüm görevleri listele         |
 | 3  | GET    | /api/tasks/:id              | Görev detayı                  |
